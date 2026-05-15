@@ -1,0 +1,21 @@
+node_modules/
+.DS_Store
+*.log
+coverage/
+resources/ui-bundle.js
+dist/
+.env
+*.sketchplugin
+
+# Non-plugin files
+*.pdf
+*.png
+*.sketch
+ocr_temp.swift
+index.html
+message-*.html
+zuoyou-*.html
+resources/images/
+images/
+.trae/
+素材/

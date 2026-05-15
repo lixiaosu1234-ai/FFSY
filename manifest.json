@@ -1,0 +1,41 @@
+{
+  "name": "Sketch2AI",
+  "description": "AI-powered Sketch design to code generator. Export design JSON, generate HTML with LLM, or pack design assets as ZIP.",
+  "author": "FFSY Team",
+  "authorEmail": "dev@ffsy.io",
+  "homepage": "https://github.com/ffsy/sketch2ai",
+  "identifier": "io.ffsy.sketch2ai",
+  "version": "1.0.0",
+  "compatibleVersion": "97",
+  "appcast": "https://raw.githubusercontent.com/ffsy/sketch2ai/main/.appcast.xml",
+  "menu": {
+    "title": "Sketch2AI",
+    "items": [
+      "openMainPanel",
+      "exportSelected",
+      "settings"
+    ]
+  },
+  "commands": [
+    {
+      "name": "Open Sketch2AI",
+      "identifier": "openMainPanel",
+      "shortcut": "cmd shift k",
+      "script": "./main.js",
+      "handler": "openMainPanel"
+    },
+    {
+      "name": "Quick Export Selected",
+      "identifier": "exportSelected",
+      "shortcut": "cmd shift e",
+      "script": "./main.js",
+      "handler": "quickExport"
+    },
+    {
+      "name": "Settings",
+      "identifier": "settings",
+      "script": "./main.js",
+      "handler": "openSettings"
+    }
+  ]
+}
